@@ -1,0 +1,7 @@
+{
+  "name": "PersonaMixer AI",
+  "description": "Generate unique, professional, or creative profile pictures by mixing your uploaded photo with AI-generated outfits and styles using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
